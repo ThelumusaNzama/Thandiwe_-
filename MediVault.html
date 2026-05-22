@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MediVault</title>
+</head>
+
+    <body>
+
+      <div class="dashboard">
+
+
+        <div class="sidebar">
+          <h2 class="logo">MediVault</h2>
+
+          <a href="MediVault.html" class="active">Overview</a>
+          <a href="patient.html">Patients</a>
+          <a href="appointment.html">Appointments</a>
+          <a href="communication.html">Communication</a>
+          <a href="report.html">Reports</a>
+          <a href="admin.html">Admin</a>
+        </div>
+
+
+        <div class="main">
+
+
+          <div class="topbar">
+            <h2>Dashboard</h2>
+            <div class="user"> Doctor</div>
+          </div>
+
+          
+          <div class="cards">
+            <div class="card stat">
+              <h3 id="totalPatients">0</h3>
+              <p>Total Patients</p>
+            </div>
+
+            <div class="card stat">
+              <h3 id="totalAppointments">0</h3>
+              <p>Appointments</p>
+            </div>
+
+            <div class="card stat">
+              <h3 id="approvedAppointments">0</h3>
+              <p>Approved</p>
+            </div>
+
+            <div class="card stat">
+              <h3 id="pendingAppointments">0</h3>
+              <p>Pending</p>
+            </div>
+          </div>
+
+          <!-- TABLE -->
+          <div class="card">
+            <h3>Recent Appointments</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Patient</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="appointmentTable"></tbody>
+            </table>
+          </div>
+
+        </div>
+
+      </div>
+
+      <script src="script.js"></script>
+    </body>
+</html>
